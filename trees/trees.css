@@ -253,5 +253,5 @@ h2{
 div p{
     background-color: darkgreen;
     border-radius: 30px;
-    border-width: 1fr;
+    padding: 20px;
 }
