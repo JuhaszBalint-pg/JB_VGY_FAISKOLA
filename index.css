@@ -19,8 +19,17 @@
     border: 1px solid black;
 }
 
-#item1.hover {
+#item1 a{
+    background-color: rgba(0, 128, 0, 0.55);
+    border-radius: 30px;
+    padding: 20px;
+    transition: all 0.5s ease;
+    display: inline-block;
+}
 
+#item1 a:hover{
+    transform: scale(1.2);
+    background-color: rgba(0, 100, 255, 0.55);
 }
 
 #item2 {
@@ -33,9 +42,19 @@
     border: 1px solid black;
 }
 
-#item2.hover {
-
+#item2 a{
+    background-color: rgba(0, 128, 0, 0.55);
+    border-radius: 30px;
+    padding: 20px;
+    transition: all 0.5s ease;
+    display: inline-block;
 }
+
+#item2 a:hover{
+    transform: scale(1.2);
+    background-color: rgba(0, 100, 255, 0.55);
+}
+
 
 #item3 {
     background-color: rgba(0, 0, 0, 0.5);

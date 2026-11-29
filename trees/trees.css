@@ -52,7 +52,8 @@ footer {
     padding: 0;
 }
 
-#fa1 {    
+#fa1 {
+    display: inline-block;    
     grid-area: fa1;
     border: 1px, solid;
     border: 1px solid black;
@@ -63,10 +64,13 @@ footer {
     background-size: cover;
     color: white;
     padding: 30px;
+    transition: all 0.5s;
+    transform-origin: center;
 }
 
-#fa1 .hover {
-
+#fa1:hover {
+    transform: translate(10vw, 2vw);
+    scale: 1.5;
 }
 
 #fa2 {    
@@ -80,10 +84,13 @@ footer {
     background-size: cover;
     color: white;
     padding: 30px;
+    display: inline-block; 
+    transition: all 0.5s;
+    transform-origin: center;
 }
 
-#fa2 .hover {
-
+#fa2:hover {
+    scale: 1.5;
 }
 
 #fa3 {    
@@ -97,10 +104,14 @@ footer {
     background-size: cover;
     color: white;
     padding: 30px;
+    display: inline-block; 
+    transition: all 0.5s;
+    transform-origin: center;
 }
 
-#fa3.hover {
-
+#fa3:hover {
+    transform: translate(-10vw, 2vw);
+    scale: 1.5;
 }
 
 #fa4 {    
@@ -114,10 +125,14 @@ footer {
     background-size: cover;
     color: white;
     padding: 30px;
+    display: inline-block; 
+    transition: all 0.5s;
+    transform-origin: center;
 }
 
-#fa4 .hover {
-
+#fa4:hover {
+    transform: translate(10vw, 2vw);
+    scale: 1.5;
 }
 
 #fa5 {    
@@ -131,10 +146,13 @@ footer {
     background-size: cover;
     color: white;
     padding: 30px;
+    display: inline-block; 
+    transition: all 0.5s;
+    transform-origin: center;
 }
 
-#fa5 .hover {
-
+#fa5:hover {
+    scale: 1.5;
 }
 
 #fa6 {    
@@ -148,10 +166,14 @@ footer {
     background-size: cover;
     color: white;
     padding: 30px;
+    display: inline-block; 
+    transition: all 0.5s;
+    transform-origin: center;
 }
 
-#fa6 .hover {
-
+#fa6:hover {
+    transform: translate(-10vw, 2vw);
+    scale: 1.5;
 }
 @media (max-width: 800px) {
     main {
@@ -197,8 +219,17 @@ footer {
     }
 }
 
+footer a{
+display: inline-block;
+border-radius: 30px;
+padding: 20px;
+background-color: rgba(0, 100, 255, 0.55);
+transition: all 0.5s ease;
+}
 
-
-
+footer a:hover{
+    background-color: rgba(0, 128, 0, 0.55);
+    transform: scale(1.2);
+}
 
 
