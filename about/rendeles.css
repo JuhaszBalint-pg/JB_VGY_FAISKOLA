@@ -47,10 +47,15 @@ button:hover{
     transform: scale(1.2);
 }
 
-legend{
+#megrendeles{
     background-color: blue;
     border-radius: 30px;
     padding: 20px;
+}
+
+legend{
+    background-color: rgba(0, 0, 255, 0.39);
+    
 }
 
 input[type="checkbox"] {
@@ -69,11 +74,12 @@ input[type="checkbox"] {
 
 
 label{
-    background-color: blue;
-    border-radius: 30px;
+    display: inline-block;
+    background-color: rgba(0, 0, 255, 0.39);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
     padding-right: 20px;
     padding-left: 20px;
-    
 }
 
 #fajtak{
@@ -97,4 +103,17 @@ label{
 input[type="checkbox"]:checked {
     background-color: green;
     border-color: green;
+}
+
+#time{
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+#datum{
+    border-radius: 30px;
+}
+
+#cim, #mennyiseg, #tel, #email, #feldolg{
+    border-radius: 30px;
 }

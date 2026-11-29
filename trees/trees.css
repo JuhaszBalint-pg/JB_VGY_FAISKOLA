@@ -217,6 +217,10 @@ footer {
         width: 100%;
         grid-area: footer;
     }
+    #fa1:hover, #fa2:hover, #fa3:hover, #fa4:hover, #fa5:hover, #fa6:hover{
+        transform: none;
+        scale: initial;
+    }
 }
 
 footer a{
@@ -232,4 +236,22 @@ footer a:hover{
     transform: scale(1.2);
 }
 
+h1{
+    display: inline-block;
+    background-color: blue;
+    border-radius: 30px;
+    padding: 20px;
+}
 
+h2{
+    display: inline-block;
+    background-color: green;
+    border-radius: 30px;
+    padding: 20px;
+}
+
+div p{
+    background-color: darkgreen;
+    border-radius: 30px;
+    border-width: 1fr;
+}
